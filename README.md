@@ -1,6 +1,6 @@
 ![Rozi Dio](img/banner.png)
 # 💫 About Me:
-🔭 I’m currently working as administration staff<br>👯 I’m looking to collaborate on project data engineer/ data analyst<br>🤝 I’m looking for opportunity <br>
+🔭 I’m currently working as administration staff<br>👯 I’m looking to collaborate on project data engineer/ data analyst<br>🤝 I’m looking for opportunity to transition my career into `data analyst or data engineer role`<br>
 
 
 ## 🌐 Socials:
